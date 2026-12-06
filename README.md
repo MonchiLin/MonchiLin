@@ -8,10 +8,8 @@
 
 <h3>Software Engineer · Web &amp; Mobile</h3>
 
-<p>I build interfaces where clarity and reliability matter —<br/>
-turning complex flows into software that feels simple.</p>
-
-<p><code>TypeScript</code> <code>React</code> <code>Next.js</code> <code>Vue</code> <code>React Native</code> <code>Flutter</code> <code>Web3</code></p>
+<p>Building web apps, cross-platform mobile clients, and on-chain interfaces.<br/>
+<sub>TypeScript · React · Next.js · Vue · React Native · Flutter · Web3</sub></p>
 
 <p><sub>It's three o'clock. Whether that's afternoon or night depends on your GitHub theme.<br/>
 The cat is asleep either way.</sub></p>
